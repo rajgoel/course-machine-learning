@@ -35,6 +35,7 @@ To maintain a productive and welcoming environment, all participants are expecte
 
 - Aim for clarity so that people from diverse backgrounds and mindsets can understand your contribution.
 - Be respectful of different viewpoints and experiences.
+- Be respectful with maintainer bandwidth, do not submit batch issues and PRs, do not submit AI generated content.
 - When providing criticism, be constructive and respectful.
 - Gracefully accept constructive criticism.
 - Avoid demeaning, discriminatory, or harassing behavior and speech.
